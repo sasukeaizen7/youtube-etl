@@ -1,0 +1,5 @@
+﻿venv/
+__pycharm__/
+.env
+__pycache__/
+*.pyc
